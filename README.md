@@ -148,3 +148,10 @@ README.md                     this file
   no partial/streaming release, no guardian quorum.
 - Retention prizes require mainnet + sustained usage — out of scope unless
   this wins and Ivan wants to keep shipping it.
+
+## Live deployment (Onyx testnet, 2026-12-10)
+
+- Realm: `gno.land/r/g1mepf8zvp8h30p3k6dr390905gysffmy5m03ply/aftersignal`
+- Page: https://onyx.testnets.gno.land/r/g1mepf8zvp8h30p3k6dr390905gysffmy5m03ply/aftersignal
+- Deploy tx: `5oUg2a8Fpj1BMz0g0kVOt7hTmX7XzQlAqRuH2C9xwu8=` (height 1756549)
+- Demo flow verified live: CreateVault (1 GNOT, 60s interval, tx `qJij+13L0sMAMwKffcTYf3O0U0n0hSM27iB0XGzXZdM=`), 75s silence, permissionless Release by beneficiary key (tx `oJEsVwLmX8/mfwE7UyYWfYbQpFOIlBcSVKKy4pRAcxc=`), beneficiary balance 1,089,000 ugnot confirmed.
